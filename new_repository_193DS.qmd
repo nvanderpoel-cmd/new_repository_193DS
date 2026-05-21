@@ -1,0 +1,31 @@
+---
+title: "test document"
+author: "Niki van der Poel"
+format: pdf
+---
+
+
+
+```{r}
+library(tidyverse)
+library(lterdatasampler)
+
+```
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
